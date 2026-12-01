@@ -82,3 +82,16 @@ Colab'da okuma adresi: `https://raw.githubusercontent.com/alperozpinar/ftek503-v
 - **Çıkarılan satırlar:** yok
 - **Not:** XML tarihi kurun belirlendiği gündür; ay başı değeri ayın ilk yayım günüdür (1 Ocak gibi tatillerde 2 Ocak).
 - **Kullanıldığı oturumlar:** 10. oturum, 11. oturum, final projesi
+
+## 2026-10-21-varliklar-aylik.csv
+
+- **Sütunlar:** Ay (YYYY-MM), Altin ($/troy ons), Brent ($/varil), BTC ($), USD (TL, döviz alış aylık ortalama)
+- **Birim ve sıklık:** aylık ortalama
+- **Dönem ve satır:** 2021-01 .. 2026-09, 69 satır
+- **Çekim tarihi:** 2026-10-21
+- **Lisans ve dağıtım yolu:** World Bank Pink Sheet CC BY 4.0 (üçüncü taraf uyarısı); Coin Metrics CC BY-NC 4.0; TCMB kaynak gösterilerek; açık repo; değiştirilmiştir
+- **Atıf satırı:** `Kaynak: World Bank, Commodity Price Data (The Pink Sheet), Monthly Prices (Updated on October 02, 2026), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Seçili sütunlar; değiştirilmiştir. Bazı seriler üçüncü taraf kaynaklıdır (dosyanın Description sayfası). Kaynak: Coin Metrics Community Data, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), değiştirilmiştir: günlük PriceUSD'nin aylık aritmetik ortalaması, iki ondalık, çekim tarihi 2026-10-21. Kaynak: TCMB, gösterge niteliğindeki döviz kurları (https://www.tcmb.gov.tr/kurlar/), USD döviz alış (ForexBuying), aylık ortalama, çekim tarihi 2026-10-21.`
+- **Dönüşümler:** Altin ve Brent Pink Sheet aylık ortalamaları ($); BTC = Coin Metrics günlük PriceUSD değerlerinin aylık ortalaması ($); USD = TCMB günlük döviz alış kurlarının aylık ortalaması (TL); dönem: üç kaynağın ortak tam ayları, 2021-01 sonrası. TL bazlı değerler derste kurla çarpılarak üretilir.
+- **Çıkarılan satırlar:** yok
+- **Not:** Pink Sheet altın serisinde Haziran 2025'te yöntem değişikliği vardır (öncesi Londra öğleden sonra fiksinin aylık ortalaması). Pink Sheet Brent ile FRED aylık Brent aynı ay için farklı olabilir.
+- **Kullanıldığı oturumlar:** 11. oturum, 12. oturum, final projesi
