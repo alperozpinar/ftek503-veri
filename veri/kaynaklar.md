@@ -95,3 +95,15 @@ Colab'da okuma adresi: `https://raw.githubusercontent.com/alperozpinar/ftek503-v
 - **Çıkarılan satırlar:** yok
 - **Not:** Pink Sheet altın serisinde Haziran 2025'te yöntem değişikliği vardır (öncesi Londra öğleden sonra fiksinin aylık ortalaması). Pink Sheet Brent ile FRED aylık Brent aynı ay için farklı olabilir.
 - **Kullanıldığı oturumlar:** 11. oturum, 12. oturum, final projesi
+
+## 2026-10-21-coinmetrics-btc-gunluk.csv
+
+- **Sütunlar:** Tarih (YYYY-MM-DD, Coin Metrics gün damgası), BTC (PriceUSD, USD), Yil
+- **Birim ve sıklık:** USD; günlük, haftanın 7 günü
+- **Dönem ve satır:** 2021-01-01 .. 2026-10-20, 2119 satır
+- **Çekim tarihi:** 2026-10-21
+- **Lisans ve dağıtım yolu:** CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); atıf, lisans bağlantısı ve "değiştirilmiştir" notu zorunlu; açık repo
+- **Atıf satırı:** `Kaynak: Coin Metrics Community Data, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), değiştirilmiştir: asset sütunu çıkarıldı; time -> Tarih (YYYY-MM-DD; Coin Metrics gün damgası); PriceUSD -> BTC; Yil sütunu eklendi; aralık seçimi: 2021-01-01 .. son, çekim tarihi 2026-10-21.`
+- **Dönüşümler:** asset sütunu çıkarıldı; time -> Tarih (YYYY-MM-DD; Coin Metrics gün damgası); PriceUSD -> BTC; Yil sütunu eklendi; aralık seçimi: 2021-01-01 .. son
+- **Çıkarılan satırlar:** yok
+- **Not:** Uzun dönem (2021 sonrası) BTC serisidir. Zirve ve dip tarihleri Coin Metrics gün damgasıyla yazılır. 5. ve 9. oturum defterleri 2025 başından başlayan `2026-10-18-coinmetrics-btc-gunluk.csv` dosyasını okur.
